@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block titulo %}
+Formulário
+{% endblock %}
+
+{% block conteudo %}
+
+    <h1>Digite Seu Nome e Sua Idade</h1>
+
+    <form method="POST">
+
+        <label>Nome:</label><br>
+        <input type="text" name="nome" placeholder="Digite seu nome" required>
+        <br><br>
+        <label>Idade:</label><br>
+        <input type="number" name="idade" placeholder="Digite sua idade" required>
+        <br><br>
+        
+        <button type="submit">Enviar</button>
+    </form>
+
+{% endblock %}
