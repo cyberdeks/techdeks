@@ -2,6 +2,7 @@ from flask import Flask, render_template, request
 from database import criar_tabela, conectar, listar_usuarios, deletar_usuario
 from flask import redirect, url_for
 from database import buscar_usuario, atualizar_usuario
+import os
 
 app = Flask(__name__)
 
@@ -58,4 +59,4 @@ def editar(id):
     return render_template("editar.html", usuario=usuario)
 
 if __name__ == "__main__":
-    app.run()
+    app.run(host="0.0.0.0", port=int(os.environ.get("PORT", 5000)))
